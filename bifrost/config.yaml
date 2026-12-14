@@ -1,0 +1,36 @@
+name: Bifrost AI Gateway
+# Tracks the upstream Bifrost release; keep in sync with BIFROST_VERSION in the Dockerfile.
+version: "2.9.1"
+slug: bifrost
+description: Fast, open-source LLM gateway with one OpenAI-compatible API for many providers
+url: https://github.com/T-Jin/ha-app-bifrost-ai
+arch:
+  - aarch64
+  - amd64
+# The Home Assistant base image ships its own init (S6 overlay v3).
+init: false
+# Start before Home Assistant Core so integrations pointing at the gateway find it up.
+startup: services
+boot: auto
+
+ports:
+  8080/tcp: 8080
+ports_description:
+  8080/tcp: Bifrost web UI and API
+webui: http://[HOST]:[PORT:8080]/
+watchdog: http://[HOST]:[PORT:8080]/health
+
+# Bifrost's app dir (config.json, config.db, logs.db) lives in this app's config
+# folder, so config.json can be edited from the File editor or Samba.
+map:
+  - type: app_config
+    read_only: false
+
+options:
+  log_level: info
+  log_style: pretty
+schema:
+  log_level: list(debug|info|warn|error)
+  log_style: list(pretty|json)
+  # Optional: required to create the first admin account in the web UI.
+  setup_token: password?
