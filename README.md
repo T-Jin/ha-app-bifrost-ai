@@ -64,7 +64,7 @@ bifrost/
   config.yaml         App definition: version, ports, options, folder mapping
   Dockerfile          Image build
   run.sh              Start script
-  icon.png            App store icon (official Bifrost icon, white on teal)
+  icon.png            App store icon (official Bifrost website favicon)
 ```
 
 ### Updating to a new Bifrost release
@@ -80,8 +80,7 @@ Home Assistant then offers the update on the app's page.
 
 [Bifrost](https://github.com/maximhq/bifrost) is developed by Maxim and licensed under Apache-2.0.
 
-The app icon (`bifrost/icon.png`) is based on the official Bifrost icon from
-the [maximhq/bifrost](https://github.com/maximhq/bifrost) project's web UI,
-recolored white on a dark-teal tile, and used here only to identify the
-software this app packages. Bifrost and its logo are trademarks of Maxim;
-this repository is not affiliated with or endorsed by Maxim.
+The app icon (`bifrost/icon.png`) is the official favicon from the Bifrost
+website (getbifrost.ai), used here only to identify the software this app
+packages. Bifrost and its logo are trademarks of Maxim; this repository is
+not affiliated with or endorsed by Maxim.
