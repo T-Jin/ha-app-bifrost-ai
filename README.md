@@ -60,6 +60,7 @@ Nothing is compiled on your device. The [Dockerfile](bifrost/Dockerfile) copies 
 
 ```
 repository.yaml       Repository metadata read by the Supervisor
+LICENSE               Apache-2.0 license for this repository's packaging
 bifrost/
   config.yaml         App definition: version, ports, options, folder mapping
   Dockerfile          Image build
@@ -75,6 +76,13 @@ Change the version in two places, keeping them in step, then push:
 - `BIFROST_VERSION` in [bifrost/Dockerfile](bifrost/Dockerfile), for example `v2.9.1`
 
 Home Assistant then offers the update on the app's page.
+
+## License
+
+The packaging in this repository (app definition, Dockerfile, start script) is
+licensed under the [Apache License 2.0](LICENSE), Copyright 2026 TJ. Bifrost
+itself, which the app packages, is developed by Maxim and also licensed under
+Apache-2.0.
 
 ## Credits
 
