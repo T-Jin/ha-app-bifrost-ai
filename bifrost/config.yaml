@@ -1,6 +1,6 @@
 name: Bifrost AI Gateway
 # Tracks the upstream Bifrost release; keep in sync with BIFROST_VERSION in the Dockerfile.
-version: "2.9.1"
+version: "2.9.2"
 slug: bifrost
 description: Fast, open-source LLM gateway with one OpenAI-compatible API for many providers
 url: https://github.com/T-Jin/ha-app-bifrost-ai

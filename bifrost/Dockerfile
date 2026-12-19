@@ -1,5 +1,5 @@
 ARG BUILD_FROM=ghcr.io/home-assistant/base:3.24
-ARG BIFROST_VERSION=v2.9.1
+ARG BIFROST_VERSION=v2.9.2
 
 # Upstream multi-arch image (amd64/arm64): source of the prebuilt binary,
 # which already embeds the web UI. Building from source on a Pi is very slow.
